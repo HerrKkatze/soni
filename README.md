@@ -44,7 +44,7 @@
 
 ```bash
 # 1. Клонировать репозиторий
-git clone https://github.com/your-username/expense-tracker.git
+git clone https://github.com/HerrKkatze/polsha.git
 cd expense-tracker
 
 # 2. (Опционально) создать виртуальное окружение
@@ -196,7 +196,7 @@ git add .
 git commit -m "Initial commit: Expense Tracker"
 
 # Публикация на GitHub
-git remote add origin https://github.com/your-username/expense-tracker.git
+git remote add origin https://github.com/HerrKkatze/polsha.git
 git push -u origin main
 ```
 
